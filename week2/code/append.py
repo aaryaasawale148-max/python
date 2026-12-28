@@ -1,0 +1,6 @@
+file = open("student.txt", "a")
+file.write("\nPython is easy language")
+file.close()
+file = open("student.txt", "r")
+print(file.read())
+file.close()
