@@ -1,0 +1,8 @@
+Python Week 2 Resources
+
+1. Python Lists
+2. Python Tuples
+3. Python Sets
+4. Python Dictionaries
+
+Reference: W3Schools Python Tutorial
