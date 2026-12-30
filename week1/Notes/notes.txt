@@ -1,2 +1,0 @@
-Python Week 1 Notes 
-Basic Introduction to Python
