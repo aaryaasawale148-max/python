@@ -1,2 +1,0 @@
-Python Week 2 Notes
-Python Data Structures and Programs
